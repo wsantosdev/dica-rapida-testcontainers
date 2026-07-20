@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WSantos.Dev.TodoList", "src\WSantos.Dev.TodoList\WSantos.Dev.TodoList.csproj", "{E59DBA15-ED6E-40AB-B422-E1DD0FD7134E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WSantos.Dev.TodoList.Tests", "test\WSantos.Dev.TodoList.Tests\WSantos.Dev.TodoList.Tests.csproj", "{14FC299C-9C25-44C7-AA49-B05608548DB1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E59DBA15-ED6E-40AB-B422-E1DD0FD7134E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E59DBA15-ED6E-40AB-B422-E1DD0FD7134E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E59DBA15-ED6E-40AB-B422-E1DD0FD7134E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E59DBA15-ED6E-40AB-B422-E1DD0FD7134E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14FC299C-9C25-44C7-AA49-B05608548DB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14FC299C-9C25-44C7-AA49-B05608548DB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14FC299C-9C25-44C7-AA49-B05608548DB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14FC299C-9C25-44C7-AA49-B05608548DB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

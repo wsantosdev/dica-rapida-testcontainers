@@ -1,0 +1,6 @@
+@WSantos.Dev.TodoList_HostAddress = http://localhost:5167
+
+GET {{WSantos.Dev.TodoList_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
